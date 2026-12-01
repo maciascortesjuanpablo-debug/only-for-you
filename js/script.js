@@ -1168,11 +1168,14 @@ function onCell(cell, item, day, isAvail){
 function showDoor(item, day){
   $('mDay').textContent = 'DÍA ' + day;
   $('mEmoji').textContent = item.emoji; $('mTitle').textContent = item.titulo; $('mText').textContent = item.texto;
+  const img = $('mImg'), au = $('mAudio');
+  img.hidden = !item.imagen; if(item.imagen){ img.onerror = () => { img.hidden = true; }; img.src = item.imagen; }
+  au.hidden = !item.audio; if(item.audio){ au.onerror = () => { au.hidden = true; }; au.src = item.audio; }
   $('overlay').hidden = false; $('mClose').focus();
   for(let i=0;i<22;i++) setTimeout(() => spawn(Math.random()*innerWidth, innerHeight+10, true), i*40);
 }
 function closeDoor(){
-  $('overlay').hidden = true;
+  $('overlay').hidden = true; $('mAudio').pause();
   if(advState === 'zoomed'){ zoomer.style.transform = ''; advState = 'open'; }
 }
 $('mClose').addEventListener('click', closeDoor);

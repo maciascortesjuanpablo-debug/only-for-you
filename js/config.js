@@ -161,31 +161,34 @@ Lo único que quiero ahora es [quererte bien|Sin prisa y sin presión. Tú marca
   respuestaSi: "Gracias por dejarme, mi vida. Prometo cuidar de esto, y de ti, con todo mi cariño 🧡",
 
   /* Calendario de adviento: del 1 al 24 de diciembre.
-     Cada puerta se abre sola el día que corresponde. */
+     Cada puerta se abre sola el día que corresponde. El orden de las líneas es el orden de los días.
+       \n dentro de un texto = salto de línea.
+       imagen (opcional) → ruta de un dibujo o foto, ej. "img/foto.jpg"
+       audio  (opcional) → ruta de un audio, ej. "audio/mensaje.mp3". Si queda "", no aparece el reproductor. */
   adviento: [
-    { emoji:"🎄", titulo:"Arranca diciembre", texto:"Se abre la primera puerta, Isa. A partir de hoy hay una sorpresa pequeña cada día. Vuelve todos los días, mi vida." },
-    { emoji:"☕", titulo:"Vale por un chocolate caliente", texto:"Lugar y hora los eliges tú. Yo pago, escucho y comparto el malvavisco." },
-    { emoji:"🎶", titulo:"Canción del día", texto:"Hoy te dedico «Paper Rings». Ya sabes por qué. Escúchala pensando en mí." },
-    { emoji:"🔍", titulo:"Algo que admiro de ti", texto:"Admiro lo atenta que eres y cómo cuidas a quien quieres. A mí me tocó verlo de cerca, y no hay mejor suerte." },
-    { emoji:"🍰", titulo:"Vale por un postre", texto:"El que quieras, del tamaño que quieras. Sin preguntas ni juicios." },
-    { emoji:"🎬", titulo:"Noche de película", texto:"Tú eliges la película, yo pongo las palomitas. Prometo no hablar durante la escena importante (casi)." },
-    { emoji:"💌", titulo:"Pregunta del día", texto:"¿Cuál es el recuerdo navideño que más te gusta? Cuéntamelo con detalles, quiero imaginarlo." },
-    { emoji:"🤗", titulo:"Vale por un abrazo", texto:"De los largos. Válido en cualquier momento, sin fecha de vencimiento." },
-    { emoji:"📸", titulo:"Mini reto", texto:"Mándame una foto de lo primero bonito que veas hoy. Sin trampas." },
-    { emoji:"🌙", titulo:"Desafío de buenas noches", texto:"Hoy antes de dormir, piensa en una cosa buena que te pasó. Yo ya tengo la mía: tú." },
-    { emoji:"✨", titulo:"Plan de luces", texto:"Vale por una salida a ver las luces navideñas de la ciudad, con algo calentito incluido." },
-    { emoji:"🙈", titulo:"Confesión", texto:"El 27 de septiembre te escribí sin saber qué iba a pasar. Hoy sé que fue de las mejores decisiones del año." },
-    { emoji:"🧡", titulo:"Tus ojos", texto:"Hoy toca decirlo otra vez: me encantan tus ojos. Y cómo me miras con ellos." },
-    { emoji:"🎤", titulo:"Tu voz", texto:"Podría escucharte hablar horas. Hoy, si puedes, mándame un audio contándome algo cualquiera. Será mi canción favorita." },
-    { emoji:"🌠", titulo:"Pide un deseo", texto:"Cierra los ojos, pide un deseo y no me lo digas. Yo también pedí uno, y ya sabes más o menos cuál es." },
-    { emoji:"🧣", titulo:"Abrígate", texto:"Hace frío. Ponte algo calentito, que me importa que estés bien." },
-    { emoji:"🎞️", titulo:"Sesión de fotos ridícula", texto:"Vale por una sesión de fotos con poses absurdas. Las mejores quedan guardadas como evidencia." },
-    { emoji:"🍕", titulo:"Cena a tu elección", texto:"Eliges el sitio, la comida y hasta el postre. Yo solo llevo hambre y buena compañía." },
-    { emoji:"⭐", titulo:"Tres cosas", texto:"Tres cosas que me gustan de ti hoy: tus ojos, tu sonrisa y lo cariñosa que eres." },
-    { emoji:"📖", titulo:"Mini cuento", texto:"Había una vez dos personas que dejaron de hablarse, y un 27 de septiembre volvieron a hacerlo. El final lo escriben ellos." },
-    { emoji:"🎧", titulo:"Playlist", texto:"Armé una playlist con canciones que me hacen pensar en ti. Pídemela y la escuchamos juntos." },
-    { emoji:"🕰️", titulo:"Cuenta regresiva", texto:"Faltan tres días para Navidad, y yo ya estoy emocionado. Mitad por la fecha, mitad por ti." },
-    { emoji:"🕯️", titulo:"Ya casi", texto:"Mañana es Nochebuena. Hoy solo quería decirte que me hace mucha ilusión verte." },
-    { emoji:"🎁", titulo:"Nochebuena", texto:"Feliz Nochebuena, mi vida. Hay un regalo preparado para ti, de esos que se entregan en persona. Avísame cuándo nos vemos." }
+    { emoji:"💌", titulo:"Una carta", texto:"Isa, mi vida:\n\nQuise hacerte este calendario para que cada día de diciembre tengas un detalle mío esperándote. No se me ocurrió una forma más bonita de recordarte, poquito a poco, lo importante que te has vuelto para mí.\n\nBienvenida. Vuelve mañana, que esto apenas empieza." },
+    { emoji:"🧡", titulo:"10 razones", texto:"Diez razones por las que me gustas:\n\n1. Lo atenta que eres conmigo.\n2. Cómo me cuidas.\n3. Lo cariñosa que eres.\n4. Las cosas lindas que me dices.\n5. Tus ojos.\n6. La forma en que me miras.\n7. Tu sonrisa.\n8. Tu voz.\n9. Tu forma de ser.\n10. Todo lo demás. Sí, todo, jajaja." },
+    { emoji:"🎶", titulo:"Una canción", texto:"Hoy te dedico «Ojos color sol», de Calle 13 y Silvio Rodríguez.\n\nCuando la escuches, acuérdate de lo mucho que me gustan tus ojos y de cómo me miras con ellos." },
+    { emoji:"🎟️", titulo:"Un cupón", texto:"VALE POR: un abrazo, un beso o un masaje.\n\nTú eliges cuál. Sin fecha de vencimiento: solo muéstrame esta tarjeta." },
+    { emoji:"✨", titulo:"Un cumplido especial", texto:"Me encanta esa forma tuya de estar pendiente. Eres atenta y cariñosa sin hacer ruido, y consigues que quien está contigo se sienta importante. Conmigo lo logras." },
+    { emoji:"🧩", titulo:"Dos acertijos", texto:"Los dos hablan de nosotros.\n\nI.\nNo soy de oro ni de plata,\nme doblo con facilidad,\nnací de una canción\ny de una promesa de verdad.\n¿Qué soy?\n\nII.\nPeso menos que un suspiro\ny tardé mucho en llegar,\nun veintisiete de septiembre\nnos volvió a juntar.\n¿Qué soy?\n\nMándame tus dos respuestas." },
+    { emoji:"🌧️", titulo:"Para un mal día", texto:"Si hoy estás triste o desanimada, no tienes que poder con todo. Respira, ve a tu ritmo y acuérdate de que aquí estoy para escucharte.\n\nLos días grises pasan. Mi cariño se queda." },
+    { emoji:"🎯", titulo:"Un reto", texto:"Tu reto de hoy: dime tres cosas que te gusten de mí.\n\nNo vale decir «todo», que esa ya me la pedí yo." },
+    { emoji:"🙏", titulo:"Gracias", texto:"Gracias por responder aquel mensaje. Gracias por estar pendiente de mí, por cuidarme y por decirme esas cosas lindas que me acompañan todo el día.\n\nNo sé si te lo digo suficiente, así que hoy te lo dejo por escrito: gracias, mi vida." },
+    { emoji:"📜", titulo:"Nuestra lista", texto:"Todavía tenemos pocos recuerdos juntos, y eso me ilusiona: casi todos están por hacer.\n\nEmpiezo la lista de lo que quiero vivir contigo:\n\n1. Ver un atardecer sin mirar el teléfono.\n2. Una conversación de esas que acaban muy tarde.\n3. Una foto de los dos que queramos guardar siempre.\n\nAhora te toca: dime tus tres." },
+    { emoji:"🌍", titulo:"Una pregunta inesperada", texto:"Si mañana pudiéramos escaparnos los dos a cualquier lugar, ¿a dónde me llevarías?" },
+    { emoji:"📝", titulo:"Un mini test", texto:"Cinco cosas que de verdad quiero saber de ti. Responde a tu ritmo, y yo también te contesto:\n\n1. ¿Qué es lo que más necesitas de alguien cuando estás mal?\n2. ¿Qué te hace sentir querida de verdad?\n3. ¿Qué miedo te cuesta contar?\n4. ¿Qué has superado que te haga sentir orgullosa?\n5. ¿Cómo te imaginas siendo feliz dentro de unos años?" },
+    { emoji:"🗺️", titulo:"Un vale especial", texto:"VALE POR: una salida donde tú elijas el lugar.\n\nSin discusiones. Tú mandas y yo te acompaño." },
+    { emoji:"🙈", titulo:"Una confesión", texto:"Me da miedo no hacerlo bien contigo.\n\nMe importas tanto que a veces le doy mil vueltas a lo que quiero decirte, porque no quiero estropear esto que estamos empezando." },
+    { emoji:"🤔", titulo:"¿Qué prefieres?", texto:"Elige y cuéntame por qué:\n\n1. Cuando estés mal, ¿que me quede en silencio contigo o que te haga reír?\n2. ¿Un detalle pequeño cada día o una gran sorpresa de vez en cuando?\n3. ¿Que te demuestre lo que siento con palabras o con hechos?\n4. ¿Hablar hasta la madrugada o pasar un día entero juntos sin mirar la hora?\n5. ¿Revivir aquel 27 de septiembre o asomarte a ver dónde estaremos en un año?" },
+    { emoji:"🪶", titulo:"Un poema", texto:"Tanto tiempo sin hablarnos,\ncada cual en su camino,\nhasta que un mensaje mío\nnos devolvió a un mismo sitio.\n\nY volviste, despacito,\ncon tus ojos, con tu voz,\ncon esa forma de verme\nque me deja sin reloj.\n\nMe cuidaste sin pedirlo,\ny aprendí de tu cariño\nque hay personas que se sienten\ncomo un rincón muy tranquilo.\n\nYo no tengo grandes cosas,\nsolo un anillo en papel\ny estas ganas, si me dejas,\nde aprenderte a querer bien." },
+    { emoji:"🫶", titulo:"Para que nunca se te olvide", texto:"Que vales muchísimo, también los días en que no lo sientes.\n\nQue no tienes que ser perfecta para que te quieran.\n\nQue puedes contarme lo que sea, sin miedo a que te juzgue.\n\nQue tu forma de cuidar es preciosa, y tú también mereces que te cuiden." },
+    { emoji:"🕯️", titulo:"Un desafío", texto:"Descríbeme tu cita ideal conmigo: dónde, qué haríamos, qué comeríamos y cómo terminaría.\n\nCon todos los detalles. Estoy tomando nota." },
+    { emoji:"🤝", titulo:"Una promesa", texto:"Te prometo que no voy a jugar con lo que sientes.\n\nVoy a ser sincero contigo, incluso cuando me cueste. No voy a desaparecer cuando estés mal. Voy a respetar tus tiempos.\n\nY mientras me dejes, voy a cuidarte como tú me cuidas a mí." },
+    { emoji:"😏", titulo:"Un mensaje coqueto", texto:"Tengo un problema: pienso en tenerte cerca, mirarte a los ojos, bajar la mirada a tu sonrisa… y se me antoja muchísimo robarte un beso.\n\nSolo si tú quieres, claro. Yo ya sé que quiero. 😏" },
+    { emoji:"🌠", titulo:"Una pregunta profunda", texto:"¿Qué sientes cuando estás conmigo, o cuando hablamos?\n\n¿Ha cambiado algo en ti desde que volvimos a hablar?\n\nY dime algo que necesites de mí y todavía no me hayas pedido." },
+    { emoji:"⏳", titulo:"Cápsula del tiempo", texto:"Escribamos cada uno una carta para el otro: lo que sentimos hoy y lo que deseamos para los dos.\n\nLas guardamos sin leerlas y las abrimos juntos el próximo 27 de septiembre." },
+    { emoji:"💍", titulo:"Una sorpresa especial", texto:"Te prometí un anillo de papel, y no se va a quedar en una pantalla.\n\nQuiero entregártelo en persona. Dime cuándo puedo verte: ese momento es mi sorpresa para ti." },
+    { emoji:"🎄", titulo:"Una carta final", texto:"Feliz Nochebuena, mi vida.\n\nQué bonito ha sido empezar a conocerte. Desde aquel 27 de septiembre me has dado atención, cuidado, cariño y muchas razones para sonreír.\n\nLo que espero compartir contigo es sencillo: escucharte, cuidarte, hacerte reír y seguir queriéndote, si me dejas.\n\nCon todo mi cariño,\ntu cielo 🧡" }
   ]
 };

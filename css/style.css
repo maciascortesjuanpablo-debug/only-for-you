@@ -491,7 +491,10 @@ body.theme-night{--bg1:#070520;--bg2:#1a1347;--bg3:#4d2b6a}
   letter-spacing:.1em;padding:5px 16px;border-radius:99px;box-shadow:0 4px 10px rgba(0,0,0,.3);white-space:nowrap}
 .m-emoji{font-size:clamp(3rem,16vw,4rem)}
 .modal h3{font-family:'Dancing Script',cursive;font-size:clamp(1.7rem,7vw,2.2rem);color:var(--accent);margin:4px 0 10px;line-height:1.15}
-.modal p{line-height:1.6;font-weight:600;font-size:clamp(.95rem,3.8vw,1.05rem)}
+.modal p{white-space:pre-line;line-height:1.6;font-weight:600;font-size:clamp(.95rem,3.8vw,1.05rem)}
+.m-img{display:block;width:100%;max-width:340px;margin:14px auto 0;border-radius:14px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.m-audio{display:block;width:100%;margin-top:14px}
+.m-img[hidden],.m-audio[hidden]{display:none}
 .toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translate(-50%,40px);background:#fff;color:var(--ink);padding:12px 20px;
   border-radius:999px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:.4s;z-index:30;
   width:max-content;max-width:90vw;text-align:center;font-size:.95rem}
