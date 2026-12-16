@@ -1055,11 +1055,11 @@ $('bqNext').addEventListener('click', () => {
 
 /* ---------- Calendario de adviento (una caja que se abre) ---------- */
 function today(){
-  // Para probar: abre index.html?dia=12 y simulará que hoy es 12 de diciembre
+  // Todas las puertas abiertas. Para probar otro día: index.html?dia=12
   const p = new URLSearchParams(location.search).get('dia');
-  const d = new Date();
-  if(p && +p >= 1 && +p <= 31) return new Date(d.getFullYear(), 11, +p);
-  return d;
+  const year = new Date().getFullYear();
+  if(p && +p >= 1 && +p <= 31) return new Date(year, 11, +p);
+  return new Date(year, 11, 31);
 }
 function openedDoors(){ try{ return JSON.parse(store.get('adv_abiertas') || '[]'); }catch(e){ return []; } }
 function toast(msg){
