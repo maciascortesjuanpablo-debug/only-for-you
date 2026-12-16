@@ -1098,30 +1098,23 @@ function updateProgress(){
 
 function renderAdvent(){
   const now = today(), year = now.getFullYear();
-  const start = new Date(year, 11, 1);
-  const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  if(midnight < start){
-    const days = Math.round((start - midnight)/86400000);
-    $('advInfo').textContent = days === 1 ? 'Mañana se abre la primera puerta ✨' : `Faltan ${days} días para que se abra la primera puerta ✨`;
-  } else if(midnight.getMonth() === 11 && midnight.getDate() <= 24){
-    $('advInfo').textContent = `Hoy es ${midnight.getDate()} de diciembre. Puedes abrir la puerta de hoy y las anteriores.`;
-  } else {
-    $('advInfo').textContent = 'Todas las puertas están abiertas. Feliz Navidad 🎅';
-  }
+  const midnight = new Date(year, now.getMonth(), now.getDate());
+  $('advInfo').textContent = 'Todas las puertas están abiertas para ti. Elige la que quieras ✨';
+
   // siempre empieza con la caja cerrada
   stage.classList.remove('open'); zoomer.style.transform = ''; advState = 'closed';
   fit();
 
   const cab = $('advent'); cab.innerHTML = '';
   CONFIG.adviento.forEach((item, idx) => {
-    const day = idx + 1, unlock = new Date(year, 11, day);
-    const isAvail = midnight >= unlock, isToday = +midnight === +unlock;
+    const day = idx + 1;
+    const isToday = +midnight === +new Date(year, 11, day);
     const c = document.createElement('button');
-    c.className = 'cell ' + (isAvail ? 'available' : 'locked') + (isToday ? ' today' : '') + (openedDoors().includes(day) ? ' opened' : '');
+    c.className = 'cell available' + (isToday ? ' today' : '') + (openedDoors().includes(day) ? ' opened' : '');
     c.style.gridArea = 'd' + day;
     c.setAttribute('aria-label', 'Día ' + day);
-    c.innerHTML = `<div class="inside">${esc(item.emoji)}</div><div class="flap"><span class="num">${day}</span>${isAvail ? '' : '<span class="lock">🔒</span>'}</div>`;
-    c.addEventListener('click', () => onCell(c, item, day, isAvail));
+    c.innerHTML = `<div class="inside">${esc(item.emoji)}</div><div class="flap"><span class="num">${day}</span></div>`;
+    c.addEventListener('click', () => onCell(c, item, day, true));
     cab.appendChild(c);
   });
   updateProgress();
